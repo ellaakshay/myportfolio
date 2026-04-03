@@ -2,8 +2,8 @@ import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ExternalLink, Github } from 'lucide-react';
-import cryptoImage from './crpto.png'; // Ensure the image is in the components folder
-import payKaroImage from './payKaro.png'; // Ensure the image is in the components folder
+import arthImage from './arthgyan.png'; // Ensure the image is in the components folder
+// import payKaroImage from './payKaro.png'; // Ensure the image is in the components folder
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -32,28 +32,27 @@ const Projects = () => {
 
   const projects = [
     {
-      title: "Arth Gyan",
+      title: "ArthGyan",
       description: "Financial Literacy Platform",
-      image: "https://camo.githubusercontent.com/a4a94e10a38321ed235cd78366435ed3a358334b046f42bcebaab050a3992270/68747470733a2f2f696d672e796f75747562652e636f6d2f76692f4a3961344b6a41454553672f6d617872657364656661756c742e6a7067",
+      image: arthImage,
       tech: ["React.js", "Node.js", "Express","Gemini APIKEY'S", "Trade viewApi"],
-      github: "https://github.com/SiddharthaArepalli/",
+      github: "https://github.com/ellaakshay",
       live: "https://arthgyan23.netlify.app/"
     },
+    // {
+    //   title: "PayKaro",
+    //   description: "Peer to Peer Payment System",
+    //   image: payKaroImage,
+    //   tech: ["Node.js", "Express.js", "Nodemon(NPM)", "MongoDB", "Mongoose" , "React" , "JWT"],
+    //   github: "https://github.com/SiddharthaArepalli/payKaro---Frontend",
+    //   live: "https://pay-karo-frontend-navy.vercel.app/"
+    // },
     {
-      title: "PayKaro",
-      description: "Peer to Peer Payment System",
-      image: payKaroImage,
-      tech: ["Node.js", "Express.js", "Nodemon(NPM)", "MongoDB", "Mongoose" , "React" , "JWT"],
-      github: "https://github.com/SiddharthaArepalli/payKaro---Frontend",
-      live: "https://pay-karo-frontend-navy.vercel.app/"
-    },
-    {
-      title: "Crypto Bazzar",
-      description: "web app for screening and analyzing cryptocurrencies using price, market cap, volume, and performance indicators",
-      image: cryptoImage,
-      tech: ["ReactJs", "CSS 3", "JavaScript", "Coingecho API"],
-      github: "https://github.com/SiddharthaArepalli/CryptoBazaar",
-      live: "https://crypto-bazaar-green.vercel.app/"
+      title: "Kubernetes Disaster Recovery",
+      description: "Built a Kubernetes disaster recovery system using Velero and Amazon S3 on Amazon EC2, enabling cross-region backup and restoration after failures",
+      image: "cryptoImage",
+      tech: ["Kubernetes", "Docker", "AWS EC2", "Amazon S3", "Velero"],
+      github: "https://github.com/ellaakshay",
     }
   ];
 

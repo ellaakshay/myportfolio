@@ -35,6 +35,15 @@ const Skills = () => {
   {
     category: "Tools & Platforms",
     items: ["Git", "Postman", "VS Code", "Figma"]
+  },
+  {
+    category: "cloud & Infrastructure",
+    items: [
+      "Kubernetes",
+      "Docker",
+      "Velero",
+      "AWS S3"
+    ]
   }
 ];
 

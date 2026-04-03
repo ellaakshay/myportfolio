@@ -78,7 +78,7 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="https://drive.google.com/file/d/14ragzUGGOdGr8dha0Y8biBSH3dLx2-Oq/view?usp=sharing"
+            href="https://drive.google.com/file/d/166JAHPLWVDEn5lYPbW4wDnEjNpt-5W6_/view?usp=drive_link"
             target="_blank"
             rel="noopener noreferrer"
             className="ml-2 px-4 py-2 rounded-full border border-white text-white font-medium hover:bg-white hover:text-black transition-colors text-base flex items-center gap-1"
