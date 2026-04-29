@@ -2,7 +2,8 @@ import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ExternalLink, Github } from 'lucide-react';
-import arthImage from './arthgyan.png'; // Ensure the image is in the components folder
+import arthImage from './arthgyan.png';
+import adminImage from './admin.png'; // Ensure the image is in the components folder
 // import payKaroImage from './payKaro.png'; // Ensure the image is in the components folder
 
 gsap.registerPlugin(ScrollTrigger);
@@ -39,14 +40,16 @@ const Projects = () => {
       github: "https://github.com/ellaakshay",
       live: "https://arthgyan23.netlify.app/"
     },
-    // {
-    //   title: "PayKaro",
-    //   description: "Peer to Peer Payment System",
-    //   image: payKaroImage,
-    //   tech: ["Node.js", "Express.js", "Nodemon(NPM)", "MongoDB", "Mongoose" , "React" , "JWT"],
-    //   github: "https://github.com/SiddharthaArepalli/payKaro---Frontend",
-    //   live: "https://pay-karo-frontend-navy.vercel.app/"
-    // },
+    {
+      title: "ExamPro",
+      description: "Online Examination System",
+      image: adminImage,
+      tech: ["React.js", "Node.js", "Express","OpenRouter-Api", "MongoDB"],
+      github: "https://github.com/ellaakshay",
+      live: "https://ellaonlineexam.onrender.com/"
+    },
+    
+   
     {
       title: "Kubernetes Disaster Recovery",
       description: "Built a Kubernetes disaster recovery system using Velero and Amazon S3 on Amazon EC2, enabling cross-region backup and restoration after failures",
